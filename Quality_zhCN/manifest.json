@@ -1,0 +1,10 @@
+{
+  "name": "Quality_zhCN",
+  "version_number": "1.0.0",
+  "website_url": "https://github.com/1eakkkk/RoR2-Mods-zhCN",
+  "description": "Quality 0.8.8 非官方简体中文补丁，含 1464 条语言记录。Simplified Chinese localization.",
+  "dependencies": [
+    "RiskofThunder-R2API_Language-1.1.0",
+    "Goorakh-Quality-0.8.8"
+  ]
+}

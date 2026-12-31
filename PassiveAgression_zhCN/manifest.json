@@ -1,0 +1,10 @@
+{
+  "name": "PassiveAgression_zhCN",
+  "version_number": "1.0.0",
+  "website_url": "https://github.com/1eakkkk/RoR2-Mods-zhCN",
+  "description": "PassiveAgression 1.4.4 非官方简体中文补丁，含 121 条语言记录。Simplified Chinese localization.",
+  "dependencies": [
+    "RiskofThunder-R2API_Language-1.1.0",
+    "RandomlyAwesome-PassiveAgression-1.4.4"
+  ]
+}
